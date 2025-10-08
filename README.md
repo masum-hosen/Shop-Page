@@ -8,7 +8,7 @@ This project fetches product data from a public API, displays them with paginati
 ## 🌐 Live Demo
 
 You can view the live project here:  
-👉 [Click to Visit Live Site](https://your-live-link.com)
+👉 [Click to Visit Live Site](https://exquisite-cocada-5d4ed7.netlify.app/)
 
 ---
 
